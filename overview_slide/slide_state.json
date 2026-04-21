@@ -1,0 +1,24 @@
+{
+  "project_info": {
+    "title": "Epeditor Skill — EnergyPlus Batch Simulation Toolkit",
+    "created": 1776417562.5677433,
+    "last_updated": 1776417799.705153,
+    "total_slides": 1
+  },
+  "slides": [
+    {
+      "id": "overview",
+      "state": "edited",
+      "pageNum": 1
+    }
+  ],
+  "outline": [
+    {
+      "id": "overview",
+      "title": "Epeditor Skill — EnergyPlus Batch Simulation Toolkit",
+      "summary": "A visual overview of the Epeditor Skill showing its four independently executable modules: Parameter Table Generation, Batch IDF Editing, Parallel Simulation, and Result Reading. Highlights the embedded epeditor v0.3.0 source, IDD files, and key API classes.",
+      "image_plan": "Use a suitable image if needed",
+      "slide_template_key": ""
+    }
+  ]
+}
